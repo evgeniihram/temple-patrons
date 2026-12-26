@@ -1,4 +1,16 @@
 {
-  "date": "2026-12-25",
-  "patrons": []
+  "date": "2026-12-26",
+  "patrons": [
+    {
+      "id": "evgeny-sevastijsky",
+      "name": "Мученик Евгений Севастийский",
+      "shortName": "Евгений Севастийский",
+      "rank": "мученик",
+      "feastDays": [
+        "12-26"
+      ],
+      "description": "",
+      "link": ""
+    }
+  ]
 }
